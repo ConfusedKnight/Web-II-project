@@ -1,0 +1,124 @@
+{
+  "products": [
+    {
+      "name": "Lion El'Jonson",
+      "description": "its time to forget the mistakes of the past and start making the mistakes of the future",
+      "legion": "Dark Angels",
+      "id": "1"
+    },
+    {
+      "name": "Fulgrim",
+      "description": "when im connecting the dots but i cant tell if im onto something or on something",
+      "legion": "Emeperor's Children",
+      "id": "2"
+    },
+    {
+      "name": "Perturabo",
+      "description": "I hate when people are like 'it takes out so much of your energy to hate someone/something' like ok? then let me waste my energy. fuck the high road i will hate as much as i please",
+      "legion": "Iron Warriors",
+      "id": "3"
+    },
+    {
+      "name": "Jhaghatai Khan",
+      "description": "i have selective hearing. im sorry, you were not selected",
+      "legion": "White Scars",
+      "id": "4"
+    },
+    {
+      "name": "Leman Russ",
+      "description": "imma be real. the crystal clear instructions werent enough for me",
+      "legion": "Space Wolves",
+      "id": "5"
+    },
+    {
+      "name": "Rogal Dorn",
+      "description": "'what that mouth do?' complain",
+      "legion": "Imperial Fists",
+      "id": "6"
+    },
+    {
+      "name": "Konrad Curze",
+      "description": "So apparently the 'bad vibes' i've been feeling are actually severe psychological distress",
+      "legion": "Night Lords",
+      "id": "7"
+    },
+    {
+      "name": "Sanguinius",
+      "description": "im not demupe, im delusional",
+      "legion": "Blood Angels",
+      "id": "8"
+    },
+    {
+      "name": "Ferrus Manus",
+      "description": "i came. i saw. i left early",
+      "legion": "Iron Hands",
+      "id": "9"
+    },
+    {
+      "name": "Angron",
+      "description": "oh you're touch starved? here eat up *fucking punches you*",
+      "legion": "World Eaters",
+      "id": "10"
+    },
+    {
+      "name": "Roboute Guilliman",
+      "description": "my ducks? in a row. ordered. disciplined. behaving predictably. your ducks? scattered. in disarray. wadding aimlessly. desperate for a leader to impose structure. pathetic.",
+      "legion": "Ultramarines",
+      "id": "11"
+    },
+    {
+      "name": "Mortarion",
+      "description": "overthinking, ruined sleep schedule, constant feeling of lonliness and existential emptiness",
+      "legion": "Death Guard",
+      "id": "12"
+    },
+    {
+      "name": "Magnus the Red",
+      "description": "being smart has never stopped me. from being a complete idiot",
+      "legion": "Thousand Sons",
+      "id": "13"
+    },
+    {
+      "name": "Horus Lupercal",
+      "description": "I got 99 problems, and i caused all of them",
+      "legion": "Luna Wolves",
+      "id": "14"
+    },
+    {
+      "name": "Lorgar Aurelian",
+      "description": "Yes i am working on my mistakes. the next one will be huge",
+      "legion": "Word Bearers",
+      "id": "15"
+    },
+    {
+      "name": "Vulkan",
+      "description": "soup should be a human right",
+      "legion": "Salamanders",
+      "id": "16"
+    },
+    {
+      "name": "Corvus Corax",
+      "description": "i love when i hear 'ive never seen you around' i know, i make sure of it",
+      "legion": "Raven Guard",
+      "id": "17"
+    },
+    {
+      "name": "Alpharius(this is a lie)",
+      "description": "you'll never know my next move, neither do i",
+      "legion": "Alpha Legion",
+      "id": "18"
+    },
+    {
+      "name": "Omegon(this is a lie)",
+      "description": "gaslighting isnt real. youre just imagining it",
+      "legion": "Alpha Legion",
+      "id": "19"
+    },
+    {
+      "id": "b2cd",
+      "name": "rylanor",
+      "description": "woe. virus bomb upon ye",
+      "legion": ""
+    }
+  ]
+}

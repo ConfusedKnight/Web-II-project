@@ -1,0 +1,42 @@
+img{
+    width: 70px;
+    height: 70px;
+}
+
+.icons{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+
+#about:hover{
+    transform: scale(1.2);
+}
+
+#links:hover{
+    transform: scale(1.2);
+}
+
+#work:hover{
+    transform: scale(1.2);
+}
+
+.abtme{
+    width: 60%;
+    height: 50%;
+    position: fixed;
+    display: none;
+
+    top: 0;
+    left: 30%;
+    bottom: 0;
+    right: 0;
+}
+
+.abtme.open{
+    z-index: 10;
+    display: block;
+    width: 0;
+    height: 0;
+}
+
